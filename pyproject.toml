@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qrankmetric-lab"
+version = "0.1.0"
+description = "Exact small-case laboratory for quantum rank-metric codes: Singleton bounds, MRD check spaces, Gabidulin constructions, CSS sectors (arXiv:2612.30645)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.setuptools]
+packages = ["qrankmetric_lab"]
